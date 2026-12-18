@@ -1,0 +1,10 @@
+{
+  "name": "ara1761",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ARA 1761 Boxing Round Planner \u2014 boxing combinations, rounds and footwork planner",
+  "engines": {
+    "node": ">=22"
+  }
+}
